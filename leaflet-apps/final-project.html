@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Longhead Darter Habitat Map</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <!-- MarkerCluster CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+    <style>
+        html, body {margin: 0; height: 100%}
+        #map {height: 100%; width: 100%}
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <button id="openAddForm" type="button">Add New Site</button>
+  
+    <div id="ui-panel" style="display: none;">
+    <form id="addSiteForm">
+        <h3>Add New Site</h3>
+
+        <input type="number" id="lng" name="lng" step="any" placeholder="Longitude" required>
+        <input type="number" id="lat" name="lat" step="any" placeholder="Latitude" required>
+        <input type="text" id="siteName" name="site_name" placeholder="Site Name" required>
+        <input type="text" id="speciesName" name="species_name" placeholder="Species Name">
+        <input type="number" id="speciesCount" name="species_count" min="0" placeholder="Species Count" required>
+        <input type="number" id="species_cpue" name="species_cpue" step="any" placeholder="Species CPUE">
+        <input type="number" id="QHEI" name="QHEI" step="any" placeholder="QHEI">
+        <input type="number" id="Lwd_cpue" name="Lwd_cpue" step="any" placeholder="LWD CPUE">
+        <input type="number" id="Cwd_cpue" name="Cwd_cpue" step="any" placeholder="CWD CPUE">
+        <input type="number" id="conductivity" name="conductivity" step="any" placeholder="Conductivity">
+        <input type="number" id="temperature" name="temperature" step="any" placeholder="Temperature">
+        <input type="number" id="dissolved_o2" name="dissolved_o2" step="any" placeholder="Dissolved Oxygen">
+        <input type="number" id="pH" name="pH" step="any" placeholder="pH">
+
+        <button type="submit">Add site</button>
+    </form>
+</div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="final_project.js"></script>
+</body>
+</html>
